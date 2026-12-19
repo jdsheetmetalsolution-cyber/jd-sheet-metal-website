@@ -1,9 +1,4 @@
 
-/* =========================================
-   J&D SHEET METAL SOLUTION
-   NAVY BLUE + BRIGHT ORANGE + LIGHT THEME
-========================================= */
-
 :root {
   --navy: #102A43;
   --navy2: #183B56;
@@ -18,13 +13,9 @@
   --font: 'DM Sans', sans-serif;
 }
 
-* {
-  box-sizing: border-box;
-}
+* { box-sizing: border-box; }
 
-html {
-  scroll-behavior: smooth;
-}
+html { scroll-behavior: smooth; }
 
 body {
   margin: 0;
@@ -33,10 +24,7 @@ body {
   font-family: var(--font);
 }
 
-a {
-  color: inherit;
-  text-decoration: none;
-}
+a { color: inherit; text-decoration: none; }
 
 .wrap {
   width: min(1180px, calc(100% - 48px));
@@ -136,9 +124,7 @@ a {
   transition: .25s;
 }
 
-.navcta:hover {
-  background: var(--orange2);
-}
+.navcta:hover { background: var(--orange2); }
 
 .navtoggle {
   display: none;
@@ -193,10 +179,6 @@ a {
   background: var(--orange);
 }
 
-.eyebrow.dark {
-  color: var(--navy);
-}
-
 .hero h1 {
   font: 800 clamp(58px, 7vw, 91px)/.93 var(--display);
   letter-spacing: .2px;
@@ -239,9 +221,7 @@ h2 em {
   border-radius: 2px;
 }
 
-.btn:hover {
-  transform: translateY(-3px);
-}
+.btn:hover { transform: translateY(-3px); }
 
 .btn-orange {
   background: var(--orange);
@@ -249,18 +229,14 @@ h2 em {
   box-shadow: 0 7px 18px rgba(255,121,0,.2);
 }
 
-.btn-orange:hover {
-  background: var(--orange2);
-}
+.btn-orange:hover { background: var(--orange2); }
 
 .btn-navy {
   background: var(--navy);
   color: #FFFFFF;
 }
 
-.btn span {
-  margin-left: 12px;
-}
+.btn span { margin-left: 12px; }
 
 .textlink {
   font-size: 11px;
@@ -295,7 +271,7 @@ h2 em {
   margin-right: 7px;
 }
 
-/* 3D HERO OBJECT */
+/* 3D HERO ANIMATION */
 
 .hero-art {
   position: absolute;
@@ -317,12 +293,7 @@ h2 em {
   width: 360px;
   height: 360px;
   border-radius: 50%;
-  background: radial-gradient(
-    circle,
-    rgba(255,121,0,.2),
-    rgba(16,42,67,.05) 50%,
-    transparent 72%
-  );
+  background: radial-gradient(circle,rgba(255,121,0,.2),rgba(16,42,67,.05) 50%,transparent 72%);
   filter: blur(10px);
   animation: glowPulse 4s ease-in-out infinite;
 }
@@ -331,7 +302,6 @@ h2 em {
   position: absolute;
   border: 1px solid rgba(16,42,67,.2);
   border-radius: 50%;
-  transform-style: preserve-3d;
 }
 
 .ring-one {
@@ -371,15 +341,9 @@ h2 em {
   inset: 0;
   border: 5px solid #506B82;
   background: linear-gradient(145deg,#E7EDF2,#8FA2B2 45%,#536D83 100%);
-  box-shadow:
-    inset 8px 8px 18px rgba(255,255,255,.8),
-    inset -10px -10px 20px rgba(16,42,67,.3),
-    0 25px 35px rgba(16,42,67,.25);
+  box-shadow: inset 8px 8px 18px rgba(255,255,255,.8),inset -10px -10px 20px rgba(16,42,67,.3),0 25px 35px rgba(16,42,67,.25);
   transform: translateZ(28px);
-  clip-path: polygon(
-    25% 0,75% 0,100% 25%,100% 75%,
-    75% 100%,25% 100%,0 75%,0 25%
-  );
+  clip-path: polygon(25% 0,75% 0,100% 25%,100% 75%,75% 100%,25% 100%,0 75%,0 25%);
 }
 
 .metal-side {
@@ -391,7 +355,6 @@ h2 em {
   background: linear-gradient(90deg,#344E64,#A6B5C0,#344E64);
   transform: rotateX(-90deg) translateZ(28px);
   transform-origin: top;
-  opacity: .9;
 }
 
 .metal-hole {
@@ -444,20 +407,9 @@ h2 em {
   box-shadow: 0 8px 20px rgba(16,42,67,.08);
 }
 
-.tag-top {
-  top: 45px;
-  left: 2%;
-}
-
-.tag-top span {
-  color: var(--orange2);
-  margin-right: 8px;
-}
-
-.tag-bottom {
-  bottom: 42px;
-  right: 0;
-}
+.tag-top { top: 45px; left: 2%; }
+.tag-top span { color: var(--orange2); margin-right: 8px; }
+.tag-bottom { bottom: 42px; right: 0; }
 
 .tag-bottom i {
   display: inline-block;
@@ -546,9 +498,7 @@ h2 em {
 
 /* GENERAL SECTIONS */
 
-.section {
-  padding: 100px 0;
-}
+.section { padding: 100px 0; }
 
 .two-col {
   display: grid;
@@ -556,26 +506,20 @@ h2 em {
   gap: 90px;
 }
 
-.section h2,
-.cta-band h2 {
+.section h2,.cta-band h2 {
   font: 800 clamp(43px,5vw,64px)/.96 var(--display);
   margin: 22px 0;
   color: var(--navy);
 }
 
-.intro,
-.capability,
-.contact-section {
-  background: #FFFFFF;
-}
+.intro,.capability,.contact-section { background: #FFFFFF; }
 
 .intro-copy {
   padding-top: 25px;
   max-width: 530px;
 }
 
-.intro-copy p,
-.cap-copy p {
+.intro-copy p,.cap-copy p {
   font-size: 14px;
   line-height: 1.9;
   color: var(--muted);
@@ -598,13 +542,7 @@ h2 em {
   color: var(--navy);
 }
 
-.underlink:hover {
-  color: var(--orange2);
-}
-
-.underlink span {
-  color: var(--orange2);
-}
+.underlink:hover { color: var(--orange2); }
 
 /* SERVICES */
 
@@ -672,360 +610,470 @@ h2 em {
   font-size: 20px;
 }
 
-/* SERVICE ANIMATIONS */
+/* 3D SERVICE VISUALS */
 
-.service-visual {
+.service-visual.realistic {
   height: 160px;
-  position: relative;
   overflow: hidden;
-  margin: 13px 0 19px;
+  position: relative;
+  background: radial-gradient(ellipse at 50% 90%,#AABBC7,transparent 65%),linear-gradient(145deg,#E9EEF2,#C4D0D9);
+  border: 1px solid #C8D3DC;
   border-radius: 3px;
-  background: linear-gradient(145deg,#E8EDF1,#C9D4DC);
-  border: 1px solid #D4DEE5;
   perspective: 700px;
 }
 
-.scene-caption {
+.realistic .scene-caption {
   position: absolute;
-  z-index: 10;
-  left: 9px;
+  z-index: 15;
   bottom: 8px;
-  font-size: 8px;
-  letter-spacing: 1px;
-  font-weight: 800;
-  color: var(--navy);
-  background: rgba(255,255,255,.92);
+  left: 8px;
   padding: 6px 8px;
+  background: rgba(255,255,255,.95);
+  color: #102A43;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 1px;
 }
 
-/* LASER MACHINE */
+/* LASER CUTTING */
 
-.laser-base {
+.laser-machine { position: absolute; inset: 0; transform-style: preserve-3d; }
+
+.laser-machine-base {
   position: absolute;
-  left: 12%;
-  right: 12%;
-  bottom: 23px;
-  height: 70px;
-  background: linear-gradient(145deg,#536E83,#1C344A);
-  transform: rotateX(55deg);
-  border-bottom: 8px solid #102A43;
-  box-shadow: 0 15px 15px rgba(16,42,67,.2);
+  bottom: 36px;
+  left: 9%;
+  width: 82%;
+  height: 34px;
+  background: linear-gradient(180deg,#506C82,#18364D 65%,#0D2438);
+  transform: rotateX(12deg) skewX(-8deg);
+  box-shadow: 0 10px 15px #536b7c55;
 }
 
-.laser-rail {
+.laser-metal-sheet {
   position: absolute;
-  left: 13%;
-  right: 13%;
-  top: 36px;
+  bottom: 56px;
+  left: 17%;
+  width: 66%;
   height: 8px;
-  background: #536D82;
-  border-radius: 5px;
+  background: linear-gradient(90deg,#7B91A1,#F0F3F5,#8197A7);
+  transform: skewX(-8deg);
 }
 
-.laser-head {
+.laser-gantry {
+  position: absolute;
+  top: 35px;
+  left: 12%;
+  width: 76%;
+  height: 9px;
+  border-radius: 8px;
+  background: linear-gradient(#7890A2,#243F55);
+}
+
+.laser-cutting-head {
   position: absolute;
   top: 27px;
-  left: 45%;
-  width: 25px;
-  height: 30px;
-  border-radius: 3px;
-  background: linear-gradient(90deg,#102A43,#526D82,#102A43);
-  border-bottom: 5px solid var(--orange);
-  animation: laserMove 3s ease-in-out infinite alternate;
+  left: 48%;
+  width: 24px;
+  height: 32px;
+  border-radius: 4px;
+  background: linear-gradient(90deg,#132C40,#6B8395,#132C40);
+  border-bottom: 5px solid #FF7900;
+  animation: realisticLaserMove 3.5s ease-in-out infinite alternate;
 }
 
-.laser-beam {
+.laser-cutting-beam {
   position: absolute;
+  top: 58px;
   left: 51%;
-  top: 56px;
-  height: 50px;
   width: 3px;
+  height: 45px;
   background: #FF7900;
-  box-shadow: 0 0 12px #FF7900;
-  animation: laserFlash .8s infinite;
+  box-shadow: 0 0 12px #FF7900,0 0 22px #FF7900;
+  animation: beamFlash .5s infinite;
 }
 
-.laser-sheet {
+.laser-sparks {
   position: absolute;
-  left: 20%;
-  right: 20%;
-  bottom: 37px;
-  height: 15px;
-  background: linear-gradient(90deg,#A6B7C3,#FFFFFF,#8298A9);
-  transform: rotateX(45deg);
-}
-
-.laser-spark {
-  position: absolute;
-  top: 95px;
+  top: 98px;
   left: 50%;
-  width: 6px;
-  height: 6px;
-  background: var(--orange);
+  width: 7px;
+  height: 7px;
+  background: #FF8A00;
   border-radius: 50%;
-  box-shadow: 0 0 10px var(--orange);
-  animation: sparkFly .7s infinite;
+  box-shadow: 12px 5px #FFB14D,-9px 8px #FF7900,4px 12px #FFB14D;
+  animation: sparksGlow .6s infinite alternate;
 }
 
-.spark-two { animation-delay: .2s; }
-.spark-three { animation-delay: .4s; }
-
-@keyframes laserMove {
-  from { left: 20%; }
-  to { left: 76%; }
+@keyframes realisticLaserMove {
+  from { left: 18%; }
+  to { left: 77%; }
 }
 
-@keyframes laserFlash {
-  0%,100% { opacity: .3; }
-  50% { opacity: 1; }
-}
+@keyframes beamFlash { 50% { opacity: .25; } }
 
-@keyframes sparkFly {
-  from { transform: translate(0,0) scale(.4); opacity: 0; }
-  40% { opacity: 1; }
-  to { transform: translate(15px,18px) scale(1.3); opacity: 0; }
+@keyframes sparksGlow {
+  from { transform: scale(.6); opacity: .4; }
+  to { transform: scale(1.5); opacity: 1; }
 }
 
 /* CNC BENDING */
 
-.press-machine {
+.bending-machine {
   position: absolute;
-  left: 14%;
+  left: 12%;
   top: 17px;
-  width: 66%;
-  height: 115px;
-  border: 7px solid #243E55;
-  background: linear-gradient(90deg,#A7B7C2,#D8E0E6);
-  box-shadow: 6px 8px 12px rgba(16,42,67,.2);
+  width: 65%;
+  height: 110px;
+  background: linear-gradient(100deg,#71899B,#D1DCE3,#71899B);
+  border: 6px solid #18364D;
+  box-shadow: 7px 9px 13px #102a4344;
+  transform: perspective(400px) rotateY(-4deg);
 }
 
-.press-top {
+.bending-machine-top {
   position: absolute;
-  left: 10%;
-  right: 10%;
-  top: 8px;
+  left: 5%;
+  right: 5%;
+  top: 7px;
   height: 12px;
-  background: linear-gradient(90deg,#FF7900,#D95D00);
+  background: linear-gradient(90deg,#D95D00,#FF8A00);
 }
 
-.press-ram {
+.bending-ram {
   position: absolute;
   left: 42%;
-  top: 20px;
+  top: 19px;
   width: 18%;
-  height: 45px;
-  background: linear-gradient(90deg,#243E55,#718A9C,#243E55);
-  animation: ramMove 2.8s ease-in-out infinite;
+  height: 47px;
+  background: linear-gradient(90deg,#18364D,#A1B0BA,#18364D);
+  animation: bendingRamMove 3s ease-in-out infinite;
 }
 
-.press-die {
+.bending-die {
   position: absolute;
-  left: 23%;
-  right: 23%;
-  bottom: 15px;
-  height: 10px;
-  background: #243E55;
-  clip-path: polygon(0 0,100% 0,75% 100%,25% 100%);
+  left: 20%;
+  right: 20%;
+  bottom: 10px;
+  height: 11px;
+  background: linear-gradient(#526D82,#18364D);
+  clip-path: polygon(0 0,100% 0,78% 100%,22% 100%);
 }
 
-.press-sheet {
+.bending-sheet {
   position: absolute;
   left: 25%;
-  width: 50%;
-  bottom: 25px;
+  bottom: 22px;
+  width: 51%;
   height: 5px;
-  background: var(--orange);
+  background: linear-gradient(90deg,#FF7900,#FFC078);
   transform-origin: center;
-  animation: sheetBend 2.8s ease-in-out infinite;
+  animation: sheetPress 3s ease-in-out infinite;
 }
 
-.press-worker {
+.bending-control {
   position: absolute;
-  right: 3%;
-  bottom: 14px;
-}
-
-.worker-head {
-  width: 18px;
-  height: 18px;
-  border-radius: 50%;
-  background: #A97953;
-  border: 3px solid #243E55;
-}
-
-.worker-body {
-  width: 21px;
+  right: -24px;
+  top: 34px;
+  width: 17px;
   height: 43px;
-  background: #234B68;
+  background: #18364D;
+  border: 3px solid #6F8799;
+  border-radius: 3px;
+}
+
+.bending-operator {
+  position: absolute;
+  right: 4%;
+  bottom: 12px;
+  width: 35px;
+  height: 85px;
+}
+
+.operator-head {
+  position: absolute;
+  left: 8px;
+  top: 5px;
+  width: 19px;
+  height: 20px;
+  background: #A87551;
+  border-radius: 50%;
+}
+
+.operator-helmet {
+  position: absolute;
+  left: 4px;
+  top: 0;
+  width: 25px;
+  height: 9px;
+  border-radius: 10px 10px 3px 3px;
+  background: #FF7900;
+  border: 2px solid #D95D00;
+}
+
+.operator-body {
+  position: absolute;
+  top: 25px;
+  left: 4px;
+  width: 26px;
+  height: 52px;
+  background: linear-gradient(90deg,#18364D,#41637B);
   border-radius: 5px 5px 0 0;
 }
 
-.worker-arm {
+.operator-arm {
   position: absolute;
-  top: 22px;
-  left: -18px;
-  width: 30px;
+  top: 38px;
+  left: -13px;
+  width: 29px;
   height: 7px;
-  background: #A97953;
+  border-radius: 5px;
+  background: #A87551;
   transform: rotate(-25deg);
   transform-origin: right;
-  animation: armMove 2.8s ease-in-out infinite;
+  animation: operatorArmMove 3s ease-in-out infinite;
 }
 
-@keyframes ramMove {
+@keyframes bendingRamMove {
   0%,15%,100% { transform: translateY(0); }
-  45%,60% { transform: translateY(22px); }
+  45%,65% { transform: translateY(22px); }
 }
 
-@keyframes sheetBend {
+@keyframes sheetPress {
   0%,20%,100% { transform: rotate(0); }
   50%,65% { transform: rotate(-14deg); }
 }
 
-@keyframes armMove {
+@keyframes operatorArmMove {
   0%,100% { transform: rotate(-25deg); }
   50% { transform: rotate(-40deg); }
 }
 
-/* WELDING */
+/* FABRICATION */
 
-.weld-table {
+.fabrication-table {
   position: absolute;
-  left: 12%;
-  right: 10%;
-  bottom: 38px;
-  height: 9px;
-  background: #243E55;
+  left: 8%;
+  bottom: 32px;
+  width: 83%;
+  height: 12px;
+  background: linear-gradient(#71899B,#18364D);
+  transform: skewX(-7deg);
 }
 
-.weld-metal {
-  position: absolute;
-  left: 39%;
-  bottom: 47px;
-  width: 55px;
-  height: 22px;
-  background: linear-gradient(135deg,#DCE5EA,#758B9B);
-  border: 2px solid #405A70;
-  transform: skew(-10deg);
-}
-
-.welder-head {
-  position: absolute;
-  left: 23%;
-  top: 28px;
-  width: 29px;
-  height: 25px;
-  border-radius: 7px;
-  background: #102A43;
-  transform: rotate(18deg);
-}
-
-.welder-body {
-  position: absolute;
-  left: 22%;
-  top: 52px;
-  width: 38px;
-  height: 64px;
-  border-radius: 7px 7px 0 0;
-  background: linear-gradient(90deg,#173A55,#38617C);
-  transform: rotate(12deg);
-}
-
-.welder-arm {
+.fabrication-metal {
   position: absolute;
   left: 43%;
-  top: 75px;
-  width: 43px;
+  bottom: 45px;
+  width: 55px;
+  height: 23px;
+  background: linear-gradient(145deg,#F0F3F5,#7F95A6);
+  border: 2px solid #526D82;
+  transform: skew(-12deg);
+}
+
+.fabricator {
+  position: absolute;
+  left: 22%;
+  bottom: 34px;
+  width: 62px;
+  height: 110px;
+}
+
+.fabricator-head {
+  position: absolute;
+  top: 3px;
+  left: 9px;
+  width: 27px;
+  height: 27px;
+  background: #A87551;
+  border-radius: 50%;
+}
+
+.fabricator-helmet {
+  position: absolute;
+  top: -3px;
+  left: 4px;
+  width: 37px;
+  height: 13px;
+  background: #FF7900;
+  border: 2px solid #D95D00;
+  border-radius: 13px 13px 3px 3px;
+}
+
+.fabricator-body {
+  position: absolute;
+  left: 3px;
+  top: 31px;
+  width: 42px;
+  height: 65px;
+  border-radius: 7px 7px 0 0;
+  background: linear-gradient(90deg,#18364D,#426782);
+  transform: rotate(10deg);
+}
+
+.fabricator-arm {
+  position: absolute;
+  top: 58px;
+  left: 35px;
+  width: 45px;
   height: 8px;
   border-radius: 5px;
-  background: #A97953;
+  background: #A87551;
   transform: rotate(25deg);
 }
 
-.weld-torch {
+.welding-torch {
   position: absolute;
-  left: 65%;
-  top: 92px;
-  width: 30px;
-  height: 5px;
-  background: #243E55;
-  transform: rotate(48deg);
-}
-
-.weld-spark {
-  position: absolute;
-  left: 66%;
-  top: 105px;
-  width: 6px;
+  left: 64%;
+  bottom: 57px;
+  width: 31px;
   height: 6px;
-  background: #FF7900;
-  border-radius: 50%;
-  box-shadow: 0 0 10px #FF7900;
-  animation: weldFlash .6s infinite;
+  background: #18364D;
+  transform: rotate(45deg);
 }
 
-.ws-two { animation-delay: .2s; }
-.ws-three { animation-delay: .4s; }
+.welding-flash {
+  position: absolute;
+  left: 67%;
+  bottom: 51px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  box-shadow: 0 0 9px 4px #FF7900,0 0 20px 8px #FFB14D;
+  animation: weldFlash .6s infinite alternate;
+}
+
+.welding-sparks {
+  position: absolute;
+  left: 67%;
+  bottom: 47px;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #FF7900;
+  box-shadow: 13px 9px #FFB14D,-12px 12px #FF7900,8px -12px #FFB14D;
+  animation: sparksGlow .5s infinite alternate;
+}
 
 @keyframes weldFlash {
-  0%,100% { opacity: .1; transform: scale(.5); }
-  50% { opacity: 1; transform: scale(2); }
+  from { opacity: .5; transform: scale(.8); }
+  to { opacity: 1; transform: scale(1.5); }
 }
 
 /* JOB WORK */
 
-.job-machine {
+.jobwork-factory {
   position: absolute;
-  inset: 15px 15px 28px;
-  border: 5px solid #344F65;
-  background: linear-gradient(145deg,#D5DFE5,#A5B5C0);
-  transform: perspective(400px) rotateX(5deg);
+  inset: 12px 12px 24px;
+  background: linear-gradient(145deg,#DCE5EB,#A9BBC8);
+  border: 5px solid #18364D;
+  box-shadow: 5px 8px 12px #102a4344;
 }
 
-.job-wheel {
+.factory-machine {
   position: absolute;
-  width: 43px;
-  height: 43px;
-  border-radius: 50%;
-  border: 8px dashed #FF7900;
-  top: 22px;
-  animation: wheelSpin 6s linear infinite;
+  left: 9%;
+  top: 10%;
+  width: 45%;
+  height: 67%;
+  background: linear-gradient(90deg,#18364D,#6C8394,#18364D);
+  border: 4px solid #334F65;
 }
 
-.wheel-one { left: 20%; }
-.wheel-two { right: 20%; animation-direction: reverse; }
-
-.job-belt {
+.factory-machine:before {
+  content: '';
   position: absolute;
-  bottom: 15px;
+  top: 12px;
+  left: 15%;
+  width: 70%;
+  height: 9px;
+  background: #FF7900;
+}
+
+.factory-table {
+  position: absolute;
   left: 5%;
   right: 5%;
-  height: 10px;
-  background: #243E55;
-  border-radius: 5px;
+  bottom: 17px;
+  height: 8px;
+  background: #18364D;
 }
 
-.job-item {
+.factory-part {
   position: absolute;
-  bottom: 28px;
-  width: 17px;
-  height: 17px;
-  background: linear-gradient(135deg,#FFFFFF,#8195A5);
+  bottom: 26px;
+  width: 20px;
+  height: 20px;
+  background: linear-gradient(135deg,#FFFFFF,#8095A5);
   border: 2px solid #526D82;
-  animation: itemMove 3.5s linear infinite;
+  animation: partMove 4s linear infinite;
 }
 
-.item-one { left: 5%; }
-.item-two { left: 5%; animation-delay: 1.15s; }
-.item-three { left: 5%; animation-delay: 2.3s; }
+.part-a { left: 12%; }
+.part-b { left: 12%; animation-delay: 1.3s; }
+.part-c { left: 12%; animation-delay: 2.6s; }
 
-@keyframes wheelSpin {
-  to { transform: rotate(360deg); }
+.factory-worker {
+  position: absolute;
+  right: 6%;
+  bottom: 23px;
+  width: 39px;
+  height: 91px;
 }
 
-@keyframes itemMove {
-  from { left: 5%; transform: rotate(0); }
-  to { left: 85%; transform: rotate(180deg); }
+.factory-worker-head {
+  position: absolute;
+  top: 0;
+  left: 9px;
+  width: 21px;
+  height: 22px;
+  border-radius: 50%;
+  background: #A87551;
+}
+
+.factory-worker-head:before {
+  content: '';
+  position: absolute;
+  top: -5px;
+  left: -4px;
+  width: 29px;
+  height: 10px;
+  background: #FF7900;
+  border-radius: 10px 10px 3px 3px;
+}
+
+.factory-worker-body {
+  position: absolute;
+  top: 23px;
+  left: 5px;
+  width: 30px;
+  height: 62px;
+  background: linear-gradient(90deg,#18364D,#476B84);
+  border-radius: 5px 5px 0 0;
+}
+
+.factory-worker-arm {
+  position: absolute;
+  top: 37px;
+  left: -8px;
+  width: 34px;
+  height: 7px;
+  background: #A87551;
+  border-radius: 5px;
+  transform: rotate(-25deg);
+}
+
+@keyframes partMove {
+  from { left: 12%; transform: rotate(0); }
+  to { left: 75%; transform: rotate(180deg); }
+}
+
+/* SERVICE HOVER */
+
+.service-card:hover .service-visual.realistic {
+  box-shadow: inset 0 0 25px #FF790022,0 8px 20px #102a4318;
 }
 
 /* CAPABILITY */
@@ -1048,15 +1096,10 @@ h2 em {
   position: absolute;
   inset: 28px;
   border: 1px solid rgba(16,42,67,.3);
-  background: repeating-linear-gradient(
-    135deg,
-    transparent 0 25px,
-    rgba(16,42,67,.05) 26px 27px
-  );
+  background: repeating-linear-gradient(135deg,transparent 0 25px,rgba(16,42,67,.05) 26px 27px);
 }
 
-.cap-frame:before,
-.cap-frame:after {
+.cap-frame:before,.cap-frame:after {
   content: '';
   position: absolute;
   border: 1px solid rgba(16,42,67,.35);
@@ -1110,9 +1153,7 @@ h2 em {
   color: var(--navy);
 }
 
-.cap-copy p {
-  color: var(--muted);
-}
+.cap-copy p { color: var(--muted); }
 
 .check-list {
   padding: 0;
@@ -1134,7 +1175,7 @@ h2 em {
   margin-right: 13px;
 }
 
-/* MACHINES */
+/* MACHINE SECTION */
 
 .machine-strip {
   background: var(--navy);
@@ -1142,13 +1183,8 @@ h2 em {
   padding: 80px 0;
 }
 
-.machine-strip .eyebrow {
-  color: #FFFFFF;
-}
-
-.machine-strip h2 {
-  color: #FFFFFF;
-}
+.machine-strip .eyebrow { color: #FFFFFF; }
+.machine-strip h2 { color: #FFFFFF; }
 
 .machine-strip .section-head p {
   max-width: 300px;
@@ -1211,17 +1247,14 @@ h2 em {
   margin: 12px 0;
 }
 
-.contact-details-copy strong {
-  color: var(--navy);
-}
+.contact-details-copy strong { color: var(--navy); }
 
 .contact-details-copy p a {
   color: var(--orange2);
   font-weight: 800;
 }
 
-.contact-highlight,
-.gst-highlight {
+.contact-highlight,.gst-highlight {
   padding: 14px 16px;
   border-left: 4px solid var(--orange);
   background: #FFF3E8;
@@ -1231,16 +1264,14 @@ h2 em {
   gap: 5px;
 }
 
-.contact-highlight span,
-.gst-highlight span {
+.contact-highlight span,.gst-highlight span {
   color: var(--orange2);
   font-size: 9px;
   font-weight: 900;
   letter-spacing: 1.5px;
 }
 
-.contact-highlight strong,
-.gst-highlight strong {
+.contact-highlight strong,.gst-highlight strong {
   color: var(--navy);
   font-size: 16px;
   font-weight: 900;
@@ -1252,9 +1283,7 @@ h2 em {
   border: 1px solid var(--line);
 }
 
-.map-button {
-  margin-top: 18px;
-}
+.map-button { margin-top: 18px; }
 
 .map-frame {
   min-height: 360px;
@@ -1293,13 +1322,8 @@ h2 em {
   padding: 65px 0 0;
 }
 
-.footer .brandtext b {
-  color: var(--orange);
-}
-
-.footer .brandtext small {
-  color: #FFFFFF;
-}
+.footer .brandtext b { color: var(--orange); }
+.footer .brandtext small { color: #FFFFFF; }
 
 .footer-main {
   display: grid;
@@ -1331,17 +1355,9 @@ h2 em {
   overflow-wrap: anywhere;
 }
 
-.footer-main>div>a:not(.brand):hover {
-  color: var(--orange);
-}
-
-.footer-contact>a {
-  font-weight: 800;
-}
-
-.footer-enquire {
-  color: var(--orange)!important;
-}
+.footer-main>div>a:not(.brand):hover { color: var(--orange); }
+.footer-contact>a { font-weight: 800; }
+.footer-enquire { color: var(--orange)!important; }
 
 .footer-bottom {
   border-top: 1px solid rgba(255,255,255,.18);
@@ -1353,7 +1369,7 @@ h2 em {
   letter-spacing: 1px;
 }
 
-/* OTHER PAGES */
+/* INNER PAGES */
 
 .page-hero {
   background: #EEF2F5;
@@ -1411,9 +1427,7 @@ h2 em {
   font: 800 28px var(--display);
 }
 
-.info-panel p {
-  color: #536778;
-}
+.info-panel p { color: #536778; }
 
 .feature-list {
   display: grid;
@@ -1461,9 +1475,7 @@ h2 em {
   color: var(--navy);
 }
 
-.machine-table td:last-child {
-  color: #536778;
-}
+.machine-table td:last-child { color: #536778; }
 
 .contact-layout {
   display: grid;
@@ -1500,9 +1512,7 @@ h2 em {
   gap: 8px;
 }
 
-.field.full {
-  grid-column: 1/-1;
-}
+.field.full { grid-column: 1/-1; }
 
 .field label {
   font-size: 10px;
@@ -1511,9 +1521,7 @@ h2 em {
   color: var(--navy);
 }
 
-.field input,
-.field textarea,
-.field select {
+.field input,.field textarea,.field select {
   border: 1px solid #CDD7DF;
   background: #FFFFFF;
   padding: 14px;
@@ -1562,16 +1570,9 @@ h2 em {
     opacity: .45;
   }
 
-  .hero-content { z-index: 5; }
-
-  .service-grid {
-    grid-template-columns: repeat(2,minmax(0,1fr));
-  }
-
+  .service-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
   .capability-grid { gap: 50px; }
-
   .footer-main { gap: 25px; }
-
   .contact-details-grid { grid-template-columns: 1fr; }
 }
 
@@ -1579,23 +1580,14 @@ h2 em {
 
 @media(max-width:680px) {
 
-  .wrap {
-    width: min(100% - 34px,1180px);
-  }
+  .wrap { width: min(100% - 34px,1180px); }
 
-  .topinner {
-    font-size: 8px;
-    gap: 10px;
-  }
-
+  .topinner { font-size: 8px; gap: 10px; }
   .topinner span:last-child { text-align: right; }
 
   .navwrap { height: 72px; }
 
-  .brand-logo {
-    width: 48px;
-    height: 44px;
-  }
+  .brand-logo { width: 48px; height: 44px; }
 
   .navtoggle { display: block; }
 
@@ -1628,9 +1620,7 @@ h2 em {
 
   .hero { min-height: 680px; }
 
-  .hero-content {
-    padding: 65px 0 35px;
-  }
+  .hero-content { padding: 65px 0 35px; }
 
   .hero h1 { font-size: 58px; }
 
@@ -1665,15 +1655,11 @@ h2 em {
   }
 
   .statgrid>div:first-child { padding-left: 10px; }
-
   .statgrid strong { font-size: 29px; }
 
   .section { padding: 70px 0; }
 
-  .two-col,
-  .capability-grid,
-  .content-grid,
-  .contact-layout {
+  .two-col,.capability-grid,.content-grid,.contact-layout {
     grid-template-columns: 1fr;
     gap: 30px;
   }
@@ -1699,19 +1685,15 @@ h2 em {
   }
 
   .service-card h3 { font-size: 22px; }
-
   .service-card p { font-size: 11px; }
-
-  .service-visual { height: 135px; }
+  .service-visual.realistic { height: 135px; }
 
   .cap-visual {
     height: 300px;
     margin-right: 18px;
   }
 
-  .machine-grid {
-    grid-template-columns: 1fr 1fr;
-  }
+  .machine-grid { grid-template-columns: 1fr 1fr; }
 
   .machine-grid>div {
     padding: 18px 10px;
@@ -1720,7 +1702,6 @@ h2 em {
 
   .machine-grid>div:first-child { padding-left: 10px; }
   .machine-grid>div:nth-child(2) { border-right: 0; }
-
   .machine-grid h3 { font-size: 19px; }
 
   .cta-inner {
@@ -1744,28 +1725,20 @@ h2 em {
   }
 
   .page-hero { padding: 60px 0; }
-
   .page-hero h1 { font-size: 54px; }
 
-  .feature-list,
-  .contact-form {
-    grid-template-columns: 1fr;
-  }
-
+  .feature-list,.contact-form { grid-template-columns: 1fr; }
   .field.full { grid-column: auto; }
 
   .contact-details-grid { gap: 25px; }
 
-  .map-frame,
-  .map-frame iframe { min-height: 280px; }
+  .map-frame,.map-frame iframe { min-height: 280px; }
 }
 
 /* ACCESSIBILITY */
 
 @media(prefers-reduced-motion:reduce) {
-  *,
-  *::before,
-  *::after {
+  *,*::before,*::after {
     animation-duration: .01ms !important;
     animation-iteration-count: 1 !important;
     scroll-behavior: auto !important;
