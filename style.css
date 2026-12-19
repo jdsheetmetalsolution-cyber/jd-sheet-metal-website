@@ -153,6 +153,7 @@ a {
   border: 0;
   color: var(--navy);
   font-size: 26px;
+  cursor: pointer;
 }
 
 /* HERO */
@@ -286,7 +287,7 @@ h2 em {
   margin-right: 7px;
 }
 
-/* ANIMATED HERO GRAPHIC */
+/* HERO ANIMATED GRAPHIC */
 
 .hero-art {
   position: absolute;
@@ -395,25 +396,10 @@ h2 em {
   box-shadow: 0 0 0 2px #82909B;
 }
 
-.hole-one {
-  top: 15px;
-  left: 15px;
-}
-
-.hole-two {
-  top: 15px;
-  right: 15px;
-}
-
-.hole-three {
-  bottom: 15px;
-  left: 15px;
-}
-
-.hole-four {
-  bottom: 15px;
-  right: 15px;
-}
+.hole-one { top: 15px; left: 15px; }
+.hole-two { top: 15px; right: 15px; }
+.hole-three { bottom: 15px; left: 15px; }
+.hole-four { bottom: 15px; right: 15px; }
 
 .part-center {
   width: 62px;
@@ -452,29 +438,10 @@ h2 em {
   box-shadow: 0 0 12px rgba(181,138,74,.45);
 }
 
-.particle-a {
-  top: 22%;
-  left: 24%;
-  animation: jdParticleFloat 4s infinite;
-}
-
-.particle-b {
-  top: 70%;
-  right: 20%;
-  animation: jdParticleFloat 5s infinite 1s;
-}
-
-.particle-c {
-  bottom: 18%;
-  left: 30%;
-  animation: jdParticleFloat 4s infinite 2s;
-}
-
-.particle-d {
-  top: 25%;
-  right: 25%;
-  animation: jdParticleFloat 6s infinite 1s;
-}
+.particle-a { top: 22%; left: 24%; animation: jdParticleFloat 4s infinite; }
+.particle-b { top: 70%; right: 20%; animation: jdParticleFloat 5s infinite 1s; }
+.particle-c { bottom: 18%; left: 30%; animation: jdParticleFloat 4s infinite 2s; }
+.particle-d { top: 25%; right: 25%; animation: jdParticleFloat 6s infinite 1s; }
 
 .motion-label {
   position: absolute;
@@ -523,33 +490,19 @@ h2 em {
   text-align: right;
 }
 
-/* ANIMATION KEYFRAMES */
-
 @keyframes jdOrbit {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
 }
 
 @keyframes jdOrbitReverse {
-  from {
-    transform: rotate(-35deg);
-  }
-  to {
-    transform: rotate(325deg);
-  }
+  from { transform: rotate(-35deg); }
+  to { transform: rotate(325deg); }
 }
 
 @keyframes jdMetalFloat {
-  0%,100% {
-    transform: translateY(0) rotate(-5deg);
-  }
-  50% {
-    transform: translateY(-13px) rotate(5deg);
-  }
+  0%,100% { transform: translateY(0) rotate(-5deg); }
+  50% { transform: translateY(-13px) rotate(5deg); }
 }
 
 @keyframes jdLaserScan {
@@ -564,14 +517,8 @@ h2 em {
 }
 
 @keyframes jdParticleFloat {
-  0%,100% {
-    transform: translateY(0);
-    opacity: .3;
-  }
-  50% {
-    transform: translateY(-25px);
-    opacity: .9;
-  }
+  0%,100% { transform: translateY(0); opacity: .3; }
+  50% { transform: translateY(-25px); opacity: .9; }
 }
 
 /* STATISTICS */
@@ -594,13 +541,8 @@ h2 em {
   border-right: 1px solid #D3DAE0;
 }
 
-.statgrid>div:first-child {
-  padding-left: 0;
-}
-
-.statgrid>div:last-child {
-  border: 0;
-}
+.statgrid>div:first-child { padding-left: 0; }
+.statgrid>div:last-child { border: 0; }
 
 .statgrid strong {
   display: block;
@@ -640,7 +582,8 @@ h2 em {
   color: var(--navy);
 }
 
-.intro {
+.intro,
+.capability {
   background: #FFFFFF;
 }
 
@@ -692,24 +635,23 @@ h2 em {
   margin-bottom: 42px;
 }
 
-.section-head h2 {
-  margin-bottom: 0;
-}
+.section-head h2 { margin-bottom: 0; }
 
 .service-grid {
   display: grid;
-  grid-template-columns: repeat(4,1fr);
+  grid-template-columns: repeat(4,minmax(0,1fr));
   gap: 16px;
 }
 
 .service-card {
   background: #FFFFFF;
   padding: 22px 20px 30px;
-  min-height: 270px;
+  min-height: 350px;
   position: relative;
   border: 1px solid #E1E6EA;
-  border-radius: 3px;
-  transition: .25s;
+  border-radius: 4px;
+  overflow: hidden;
+  transition: transform .25s,box-shadow .25s,border-color .25s;
 }
 
 .service-card:hover {
@@ -723,21 +665,6 @@ h2 em {
   font-size: 9px;
   letter-spacing: 1.5px;
   color: #89949D;
-}
-
-.service-photo {
-  display: block;
-  width: 100%;
-  height: 150px;
-  object-fit: cover;
-  margin: 12px 0 18px;
-  border-radius: 3px;
-}
-
-.line-icon {
-  font: 48px var(--display);
-  color: var(--gold2);
-  margin: 25px 0 12px;
 }
 
 .service-card h3 {
@@ -760,11 +687,388 @@ h2 em {
   color: var(--gold2);
 }
 
-/* CAPABILITY */
+/* SERVICE ANIMATION SCENES */
 
-.capability {
-  background: #FFFFFF;
+.service-visual {
+  height: 155px;
+  position: relative;
+  overflow: hidden;
+  margin: 12px 0 18px;
+  border-radius: 3px;
+  background: linear-gradient(145deg,#E9EEF1,#D6DFE5);
+  border: 1px solid #DCE3E8;
 }
+
+.scene-caption {
+  position: absolute;
+  left: 10px;
+  bottom: 8px;
+  font: 700 8px var(--font);
+  letter-spacing: 1px;
+  color: #526170;
+  background: rgba(255,255,255,.85);
+  padding: 5px 7px;
+  border-radius: 2px;
+}
+
+/* LASER CUTTING */
+
+.laser-machine {
+  position: absolute;
+  inset: 18px 16px 22px;
+  border: 5px solid #65798A;
+  border-bottom-width: 9px;
+  border-radius: 4px;
+  background: linear-gradient(#F9FBFC,#CBD5DC);
+  box-shadow: inset 0 -8px 0 rgba(38,56,74,.08);
+}
+
+.laser-rail {
+  position: absolute;
+  left: 8%;
+  right: 8%;
+  top: 22px;
+  height: 6px;
+  background: #52697C;
+  border-radius: 3px;
+}
+
+.laser-head {
+  position: absolute;
+  top: 19px;
+  left: 48%;
+  width: 22px;
+  height: 25px;
+  background: #B58A4A;
+  border: 3px solid #52697C;
+  border-radius: 3px;
+  animation: laserHeadMove 3.5s ease-in-out infinite alternate;
+}
+
+.laser-sheet {
+  position: absolute;
+  left: 12%;
+  right: 12%;
+  bottom: 15px;
+  height: 35px;
+  background: linear-gradient(145deg,#AEBBC5,#E4E9ED);
+  border: 1px solid #81909C;
+  transform: skewX(-8deg);
+}
+
+.laser-line {
+  position: absolute;
+  top: 44px;
+  left: 51%;
+  height: 65px;
+  width: 2px;
+  background: #D99B45;
+  box-shadow: 0 0 7px 2px rgba(217,155,69,.7);
+  animation: laserPulse 1.2s infinite;
+}
+
+.spark {
+  position: absolute;
+  width: 5px;
+  height: 5px;
+  background: #E4A34E;
+  border-radius: 50%;
+  box-shadow: 0 0 8px #E4A34E;
+  animation: sparkFly .8s infinite;
+}
+
+.spark-one { left: 48%; top: 88px; }
+.spark-two { left: 53%; top: 92px; animation-delay: .2s; }
+.spark-three { left: 56%; top: 83px; animation-delay: .4s; }
+
+@keyframes laserHeadMove {
+  from { left: 18%; }
+  to { left: 76%; }
+}
+
+@keyframes laserPulse {
+  0%,100% { opacity: .35; }
+  50% { opacity: 1; }
+}
+
+@keyframes sparkFly {
+  0% {
+    transform: translate(0,0) scale(.5);
+    opacity: 0;
+  }
+  30% { opacity: 1; }
+  100% {
+    transform: translate(12px,18px) scale(1.2);
+    opacity: 0;
+  }
+}
+
+/* HINDUSTAN CNC PRESS BRAKE WITH OPERATOR */
+
+.press-frame {
+  position: absolute;
+  inset: 12px 18px 20px;
+  border: 7px solid #52697C;
+  border-bottom: 10px solid #52697C;
+  border-radius: 4px;
+  background: #DCE4E9;
+}
+
+.press-top {
+  position: absolute;
+  left: 10%;
+  right: 10%;
+  top: 10px;
+  height: 13px;
+  background: #B58A4A;
+  border-radius: 2px;
+}
+
+.press-ram {
+  position: absolute;
+  left: 43%;
+  top: 22px;
+  width: 18%;
+  height: 48px;
+  background: #64798B;
+  border: 3px solid #43596C;
+  animation: pressDown 2.8s ease-in-out infinite;
+}
+
+.press-die {
+  position: absolute;
+  left: 24%;
+  right: 24%;
+  bottom: 20px;
+  height: 12px;
+  background: #52697C;
+  clip-path: polygon(0 0,100% 0,75% 100%,25% 100%);
+}
+
+.press-sheet {
+  position: absolute;
+  left: 24%;
+  width: 52%;
+  bottom: 32px;
+  height: 5px;
+  background: #B58A4A;
+  transform-origin: center;
+  animation: sheetBend 2.8s ease-in-out infinite;
+}
+
+.worker-head {
+  position: absolute;
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  background: #BD936E;
+  right: 2px;
+  bottom: 40px;
+  border: 3px solid #52697C;
+}
+
+.worker-body {
+  position: absolute;
+  width: 20px;
+  height: 42px;
+  background: #526F83;
+  right: 0;
+  bottom: 0;
+  border-radius: 5px 5px 0 0;
+}
+
+.worker-arm {
+  position: absolute;
+  width: 32px;
+  height: 7px;
+  background: #BD936E;
+  right: 9px;
+  bottom: 39px;
+  transform: rotate(-25deg);
+  transform-origin: right;
+  animation: workerOperate 2.8s ease-in-out infinite;
+}
+
+@keyframes pressDown {
+  0%,15%,100% { transform: translateY(0); }
+  45%,60% { transform: translateY(22px); }
+}
+
+@keyframes sheetBend {
+  0%,20%,100% { transform: rotate(0); }
+  50%,65% { transform: rotate(-13deg); }
+}
+
+@keyframes workerOperate {
+  0%,100% { transform: rotate(-25deg); }
+  50% { transform: rotate(-42deg); }
+}
+
+/* WELDING AND FABRICATION WORKER */
+
+.weld-table {
+  position: absolute;
+  left: 12%;
+  right: 10%;
+  bottom: 35px;
+  height: 9px;
+  background: #52697C;
+  border-radius: 2px;
+}
+
+.weld-part {
+  position: absolute;
+  left: 35%;
+  bottom: 44px;
+  width: 55px;
+  height: 23px;
+  background: linear-gradient(135deg,#AEBBC5,#64798B);
+  border: 2px solid #52697C;
+  transform: skew(-12deg);
+}
+
+.welder-head {
+  position: absolute;
+  left: 25%;
+  top: 28px;
+  width: 27px;
+  height: 23px;
+  background: #40586D;
+  border-radius: 7px 7px 3px 3px;
+  transform: rotate(18deg);
+}
+
+.welder-body {
+  position: absolute;
+  left: 22%;
+  top: 52px;
+  width: 37px;
+  height: 65px;
+  background: #526F83;
+  border-radius: 9px 9px 2px 2px;
+  transform: rotate(12deg);
+}
+
+.welder-arm {
+  position: absolute;
+  left: 43%;
+  top: 70px;
+  width: 47px;
+  height: 9px;
+  background: #BD936E;
+  border-radius: 8px;
+  transform: rotate(28deg);
+  transform-origin: left;
+}
+
+.weld-torch {
+  position: absolute;
+  left: 65%;
+  top: 91px;
+  width: 31px;
+  height: 5px;
+  background: #465A6C;
+  transform: rotate(52deg);
+  transform-origin: left;
+}
+
+.weld-spark {
+  position: absolute;
+  left: 66%;
+  top: 105px;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #E6A34B;
+  box-shadow: 0 0 9px #E6A34B;
+  animation: weldFlash .55s infinite;
+}
+
+.ws-two {
+  animation-delay: .2s;
+  transform: translate(9px,5px);
+}
+
+.ws-three {
+  animation-delay: .4s;
+  transform: translate(-7px,8px);
+}
+
+@keyframes weldFlash {
+  0%,100% {
+    opacity: .15;
+    transform: scale(.5);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.8);
+  }
+}
+
+/* JOB WORK AND REPEAT PRODUCTION */
+
+.job-belt {
+  position: absolute;
+  left: 9%;
+  right: 9%;
+  bottom: 43px;
+  height: 13px;
+  background: #607789;
+  border-radius: 8px;
+  box-shadow: 0 4px 0 #AEBBC5;
+}
+
+.job-gear {
+  position: absolute;
+  color: #B58A4A;
+  font-size: 48px;
+  line-height: 1;
+  animation: gearSpin 7s linear infinite;
+}
+
+.gear-one {
+  left: 22%;
+  top: 28px;
+}
+
+.gear-two {
+  right: 20%;
+  top: 43px;
+  font-size: 36px;
+  animation-direction: reverse;
+}
+
+.job-piece {
+  position: absolute;
+  bottom: 58px;
+  width: 22px;
+  height: 22px;
+  background: linear-gradient(135deg,#D9E0E5,#8293A0);
+  border: 2px solid #607789;
+  border-radius: 3px;
+  animation: partsMove 3.8s linear infinite;
+}
+
+.piece-one { left: 12%; }
+.piece-two { left: 12%; animation-delay: 1.25s; }
+.piece-three { left: 12%; animation-delay: 2.5s; }
+
+@keyframes gearSpin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes partsMove {
+  from {
+    left: 12%;
+    transform: rotate(0);
+  }
+  to {
+    left: 82%;
+    transform: rotate(180deg);
+  }
+}
+
+/* CAPABILITY */
 
 .capability-grid {
   display: grid;
@@ -869,7 +1173,7 @@ h2 em {
   margin-right: 13px;
 }
 
-/* MACHINES */
+/* MACHINE STRIP */
 
 .machine-strip {
   background: #E8EDF1;
@@ -897,13 +1201,8 @@ h2 em {
   border-right: 1px solid #D1D9DF;
 }
 
-.machine-grid>div:first-child {
-  padding-left: 0;
-}
-
-.machine-grid>div:last-child {
-  border: 0;
-}
+.machine-grid>div:first-child { padding-left: 0; }
+.machine-grid>div:last-child { border: 0; }
 
 .machine-grid b {
   font-size: 9px;
@@ -922,11 +1221,63 @@ h2 em {
   margin: 0;
 }
 
+/* CONTACT AND GOOGLE MAP */
+
+.contact-section {
+  background: #FFFFFF;
+}
+
+.contact-details-grid {
+  display: grid;
+  grid-template-columns: .9fr 1.1fr;
+  gap: 42px;
+  align-items: stretch;
+}
+
+.contact-details-copy p {
+  font-size: 13px;
+  line-height: 1.8;
+  color: #63717E;
+  margin: 12px 0;
+}
+
+.contact-details-copy strong {
+  color: #26384A;
+}
+
+.contact-details-copy a:not(.btn) {
+  color: #9B743D;
+}
+
+.map-button {
+  margin-top: 18px;
+}
+
+.map-frame {
+  min-height: 360px;
+  border: 1px solid #DDE3E8;
+  border-radius: 4px;
+  overflow: hidden;
+  background: #E9EDF0;
+}
+
+.map-frame iframe {
+  width: 100%;
+  height: 100%;
+  min-height: 360px;
+  border: 0;
+  display: block;
+}
+
 /* CTA */
 
 .cta-band {
   background: #F4F6F8;
   padding: 68px 0;
+}
+
+.cta-band .eyebrow {
+  color: #697783;
 }
 
 .cta-inner {
@@ -1234,7 +1585,7 @@ h2 em {
   }
 
   .service-grid {
-    grid-template-columns: repeat(2,1fr);
+    grid-template-columns: repeat(2,minmax(0,1fr));
   }
 
   .capability-grid {
@@ -1248,12 +1599,20 @@ h2 em {
   .two-col {
     gap: 40px;
   }
+
+  .contact-details-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .map-frame,
+  .map-frame iframe {
+    min-height: 320px;
+  }
 }
 
 /* MOBILE */
 
 @media(max-width:680px) {
-
   .wrap {
     width: min(100% - 34px,1180px);
   }
@@ -1398,8 +1757,8 @@ h2 em {
   }
 
   .service-card {
-    padding: 20px 15px;
-    min-height: 255px;
+    padding: 16px 12px;
+    min-height: 340px;
   }
 
   .service-card h3 {
@@ -1410,8 +1769,8 @@ h2 em {
     font-size: 11px;
   }
 
-  .service-photo {
-    height: 130px;
+  .service-visual {
+    height: 135px;
   }
 
   .cap-visual {
@@ -1491,13 +1850,22 @@ h2 em {
   .field.full {
     grid-column: auto;
   }
+
+  .contact-details-grid {
+    gap: 24px;
+  }
+
+  .map-frame,
+  .map-frame iframe {
+    min-height: 280px;
+  }
 }
 
-/* REDUCED MOTION ACCESSIBILITY */
+/* ACCESSIBILITY */
 
 @media(prefers-reduced-motion:reduce) {
-  .hero-motion,
-  .hero-motion * {
+  .hero-motion *,
+  .service-visual * {
     animation: none !important;
     scroll-behavior: auto !important;
   }
